@@ -2,7 +2,7 @@
   "title": "HYDRA LADDER LEADERBOARD",
   "dailyUpdate": "08:00 AM",
   "resetInfo": "Rankings reset every Friday at 16:00H.",
-  "lastUpdated": "2026-11-28 21:10",
+  "lastUpdated": "2026-11-29 14:07",
   "rows": [
     {
       "rank": 1,
@@ -17,10 +17,10 @@
     {
       "rank": 2,
       "membership": "250306",
-      "points": 1131,
+      "points": 1327,
       "tier": "Bronze III",
       "tierImage": "images/tiers/bronze3.webp",
-      "progress": 13,
+      "progress": 33,
       "status": "Top 8",
       "statusImage": "images/status/top8.webp"
     },
@@ -46,21 +46,21 @@
     },
     {
       "rank": 5,
-      "membership": "250038",
-      "points": 265,
+      "membership": "250267",
+      "points": 348,
       "tier": "Bronze I",
       "tierImage": "images/tiers/bronze1.webp",
-      "progress": 41,
+      "progress": 62,
       "status": "Top 8",
       "statusImage": "images/status/top8.webp"
     },
     {
       "rank": 6,
-      "membership": "250267",
-      "points": 180,
+      "membership": "250038",
+      "points": 265,
       "tier": "Bronze I",
       "tierImage": "images/tiers/bronze1.webp",
-      "progress": 20,
+      "progress": 41,
       "status": "Top 8",
       "statusImage": "images/status/top8.webp"
     },
