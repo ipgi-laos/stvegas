@@ -2,15 +2,15 @@
   "title": "HYDRA LADDER LEADERBOARD",
   "dailyUpdate": "08:00 AM",
   "resetInfo": "Rankings reset every Friday at 16:00H.",
-  "lastUpdated": "2026-11-30 06:06",
+  "lastUpdated": "2026-12-01 06:14",
   "rows": [
     {
       "rank": 1,
       "membership": "250005",
-      "points": 3084,
-      "tier": "Bronze IV",
-      "tierImage": "images/tiers/bronze4.webp",
-      "progress": 72,
+      "points": 6608,
+      "tier": "Silver I",
+      "tierImage": "images/tiers/silver1.webp",
+      "progress": 64,
       "status": "Top 8",
       "statusImage": "images/status/top8.webp"
     },
@@ -26,6 +26,16 @@
     },
     {
       "rank": 3,
+      "membership": "250038",
+      "points": 1059,
+      "tier": "Bronze III",
+      "tierImage": "images/tiers/bronze3.webp",
+      "progress": 6,
+      "status": "Top 8",
+      "statusImage": "images/status/top8.webp"
+    },
+    {
+      "rank": 4,
       "membership": "250360",
       "points": 659,
       "tier": "Bronze II",
@@ -35,7 +45,7 @@
       "statusImage": "images/status/top8.webp"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "membership": "250012",
       "points": 551,
       "tier": "Bronze II",
@@ -45,7 +55,7 @@
       "statusImage": "images/status/top8.webp"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "membership": "250267",
       "points": 497,
       "tier": "Bronze I",
@@ -55,22 +65,12 @@
       "statusImage": "images/status/top8.webp"
     },
     {
-      "rank": 6,
-      "membership": "250038",
-      "points": 265,
-      "tier": "Bronze I",
-      "tierImage": "images/tiers/bronze1.webp",
-      "progress": 41,
-      "status": "Top 8",
-      "statusImage": "images/status/top8.webp"
-    },
-    {
       "rank": 7,
       "membership": "250202",
-      "points": 186,
+      "points": 248,
       "tier": "Bronze I",
       "tierImage": "images/tiers/bronze1.webp",
-      "progress": 22,
+      "progress": 37,
       "status": "Top 8",
       "statusImage": "images/status/top8.webp"
     },
