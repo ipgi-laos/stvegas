@@ -2,20 +2,50 @@
   "title": "HYDRA LADDER LEADERBOARD",
   "dailyUpdate": "08:00 AM",
   "resetInfo": "Rankings reset every Friday at 16:00H.",
-  "lastUpdated": "2026-12-07 14:11",
+  "lastUpdated": "2026-12-08 06:33",
   "rows": [
     {
       "rank": 1,
-      "membership": "250005",
-      "points": 3199,
-      "tier": "Bronze IV",
-      "tierImage": "images/tiers/bronze4.webp",
-      "progress": 80,
+      "membership": "250252",
+      "points": 6330,
+      "tier": "Silver I",
+      "tierImage": "images/tiers/silver1.webp",
+      "progress": 53,
       "status": "Top 8",
       "statusImage": "images/status/top8.webp"
     },
     {
       "rank": 2,
+      "membership": "250005",
+      "points": 5910,
+      "tier": "Silver I",
+      "tierImage": "images/tiers/silver1.webp",
+      "progress": 36,
+      "status": "Top 8",
+      "statusImage": "images/status/top8.webp"
+    },
+    {
+      "rank": 3,
+      "membership": "250012",
+      "points": 5472,
+      "tier": "Silver I",
+      "tierImage": "images/tiers/silver1.webp",
+      "progress": 19,
+      "status": "Top 8",
+      "statusImage": "images/status/top8.webp"
+    },
+    {
+      "rank": 4,
+      "membership": "250038",
+      "points": 2886,
+      "tier": "Bronze IV",
+      "tierImage": "images/tiers/bronze4.webp",
+      "progress": 59,
+      "status": "Top 8",
+      "statusImage": "images/status/top8.webp"
+    },
+    {
+      "rank": 5,
       "membership": "250202",
       "points": 2513,
       "tier": "Bronze IV",
@@ -25,17 +55,7 @@
       "statusImage": "images/status/top8.webp"
     },
     {
-      "rank": 3,
-      "membership": "250012",
-      "points": 1953,
-      "tier": "Bronze III",
-      "tierImage": "images/tiers/bronze3.webp",
-      "progress": 95,
-      "status": "Top 8",
-      "statusImage": "images/status/top8.webp"
-    },
-    {
-      "rank": 4,
+      "rank": 6,
       "membership": "250218",
       "points": 1925,
       "tier": "Bronze III",
@@ -45,47 +65,47 @@
       "statusImage": "images/status/top8.webp"
     },
     {
-      "rank": 5,
+      "rank": 7,
       "membership": "250267",
-      "points": 1310,
+      "points": 1523,
       "tier": "Bronze III",
       "tierImage": "images/tiers/bronze3.webp",
-      "progress": 31,
-      "status": "Top 8",
-      "statusImage": "images/status/top8.webp"
-    },
-    {
-      "rank": 6,
-      "membership": "250143",
-      "points": 492,
-      "tier": "Bronze I",
-      "tierImage": "images/tiers/bronze1.webp",
-      "progress": 98,
-      "status": "Top 8",
-      "statusImage": "images/status/top8.webp"
-    },
-    {
-      "rank": 7,
-      "membership": "250306",
-      "points": 439,
-      "tier": "Bronze I",
-      "tierImage": "images/tiers/bronze1.webp",
-      "progress": 85,
+      "progress": 52,
       "status": "Top 8",
       "statusImage": "images/status/top8.webp"
     },
     {
       "rank": 8,
-      "membership": "250047",
-      "points": 172,
-      "tier": "Bronze I",
-      "tierImage": "images/tiers/bronze1.webp",
-      "progress": 18,
+      "membership": "250306",
+      "points": 1173,
+      "tier": "Bronze III",
+      "tierImage": "images/tiers/bronze3.webp",
+      "progress": 17,
       "status": "Top 8",
       "statusImage": "images/status/top8.webp"
     },
     {
       "rank": 9,
+      "membership": "250143",
+      "points": 492,
+      "tier": "Bronze I",
+      "tierImage": "images/tiers/bronze1.webp",
+      "progress": 98,
+      "status": "Rising",
+      "statusImage": "images/status/rising.webp"
+    },
+    {
+      "rank": 10,
+      "membership": "250047",
+      "points": 172,
+      "tier": "Bronze I",
+      "tierImage": "images/tiers/bronze1.webp",
+      "progress": 18,
+      "status": "Almost Promoted",
+      "statusImage": "images/status/promoted.webp"
+    },
+    {
+      "rank": 11,
       "membership": "250354",
       "points": 71,
       "tier": "Unranked",
@@ -93,26 +113,6 @@
       "progress": 0,
       "status": "Almost Promoted",
       "statusImage": "images/status/promoted.webp"
-    },
-    {
-      "rank": 10,
-      "membership": "250038",
-      "points": 8,
-      "tier": "Unranked",
-      "tierImage": "",
-      "progress": 0,
-      "status": "Almost Promoted",
-      "statusImage": "images/status/promoted.webp"
-    },
-    {
-      "rank": 11,
-      "membership": "",
-      "points": 0,
-      "tier": "Unranked",
-      "tierImage": "",
-      "progress": 0,
-      "status": "Unranked",
-      "statusImage": ""
     },
     {
       "rank": 12,
