@@ -2,25 +2,25 @@
   "title": "HYDRA LADDER LEADERBOARD",
   "dailyUpdate": "08:00 AM",
   "resetInfo": "Rankings reset every Friday at 16:00H.",
-  "lastUpdated": "2026-12-12 07:23",
+  "lastUpdated": "2026-12-12 21:13",
   "rows": [
     {
       "rank": 1,
-      "membership": "250072",
-      "points": 3113,
-      "tier": "Bronze IV",
-      "tierImage": "images/tiers/bronze4.webp",
-      "progress": 74,
+      "membership": "250012",
+      "points": 8566,
+      "tier": "Silver II",
+      "tierImage": "images/tiers/silver2.webp",
+      "progress": 43,
       "status": "Top 8",
       "statusImage": "images/status/top8.webp"
     },
     {
       "rank": 2,
-      "membership": "250012",
-      "points": 2112,
+      "membership": "250072",
+      "points": 3113,
       "tier": "Bronze IV",
       "tierImage": "images/tiers/bronze4.webp",
-      "progress": 7,
+      "progress": 74,
       "status": "Top 8",
       "statusImage": "images/status/top8.webp"
     },
@@ -56,23 +56,23 @@
     },
     {
       "rank": 6,
-      "membership": "",
-      "points": 0,
+      "membership": "250267",
+      "points": 47,
       "tier": "Unranked",
       "tierImage": "",
       "progress": 0,
-      "status": "Unranked",
-      "statusImage": ""
+      "status": "Top 8",
+      "statusImage": "images/status/top8.webp"
     },
     {
       "rank": 7,
-      "membership": "",
-      "points": 0,
+      "membership": "250202",
+      "points": 43,
       "tier": "Unranked",
       "tierImage": "",
       "progress": 0,
-      "status": "Unranked",
-      "statusImage": ""
+      "status": "Top 8",
+      "statusImage": "images/status/top8.webp"
     },
     {
       "rank": 8,
