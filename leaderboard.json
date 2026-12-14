@@ -2,20 +2,30 @@
   "title": "HYDRA LADDER LEADERBOARD",
   "dailyUpdate": "08:00 AM",
   "resetInfo": "Rankings reset every Friday at 16:00H.",
-  "lastUpdated": "2026-12-14 06:08",
+  "lastUpdated": "2026-12-15 06:10",
   "rows": [
     {
       "rank": 1,
       "membership": "250012",
-      "points": 8566,
+      "points": 9922,
       "tier": "Silver II",
       "tierImage": "images/tiers/silver2.webp",
-      "progress": 43,
+      "progress": 97,
       "status": "Top 8",
       "statusImage": "images/status/top8.webp"
     },
     {
       "rank": 2,
+      "membership": "250252",
+      "points": 3652,
+      "tier": "Bronze V",
+      "tierImage": "images/tiers/bronze5.webp",
+      "progress": 10,
+      "status": "Top 8",
+      "statusImage": "images/status/top8.webp"
+    },
+    {
+      "rank": 3,
       "membership": "250072",
       "points": 3113,
       "tier": "Bronze IV",
@@ -25,17 +35,17 @@
       "statusImage": "images/status/top8.webp"
     },
     {
-      "rank": 3,
-      "membership": "250252",
-      "points": 2678,
+      "rank": 4,
+      "membership": "250038",
+      "points": 2829,
       "tier": "Bronze IV",
       "tierImage": "images/tiers/bronze4.webp",
-      "progress": 45,
+      "progress": 55,
       "status": "Top 8",
       "statusImage": "images/status/top8.webp"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "membership": "250005",
       "points": 2648,
       "tier": "Bronze IV",
@@ -45,32 +55,22 @@
       "statusImage": "images/status/top8.webp"
     },
     {
-      "rank": 5,
-      "membership": "250038",
-      "points": 2305,
-      "tier": "Bronze IV",
-      "tierImage": "images/tiers/bronze4.webp",
-      "progress": 20,
-      "status": "Top 8",
-      "statusImage": "images/status/top8.webp"
-    },
-    {
       "rank": 6,
-      "membership": "250267",
-      "points": 47,
-      "tier": "Unranked",
-      "tierImage": "",
-      "progress": 0,
+      "membership": "250202",
+      "points": 490,
+      "tier": "Bronze I",
+      "tierImage": "images/tiers/bronze1.webp",
+      "progress": 98,
       "status": "Top 8",
       "statusImage": "images/status/top8.webp"
     },
     {
       "rank": 7,
-      "membership": "250202",
-      "points": 43,
-      "tier": "Unranked",
-      "tierImage": "",
-      "progress": 0,
+      "membership": "250267",
+      "points": 409,
+      "tier": "Bronze I",
+      "tierImage": "images/tiers/bronze1.webp",
+      "progress": 77,
       "status": "Top 8",
       "statusImage": "images/status/top8.webp"
     },
