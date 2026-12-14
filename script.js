@@ -156,6 +156,23 @@ async function loadLeaderboard() {
   }
 }
 
+function initSnow() {
+  const layer = document.getElementById('snowLayer');
+  if (!layer || layer.dataset.ready) return;
+  for (let i = 0; i < 32; i++) {
+    const flake = document.createElement('span');
+    flake.className = 'snowflake';
+    const size = 2 + Math.random() * 5;
+    flake.style.width = flake.style.height = `${size}px`;
+    flake.style.left = `${Math.random() * 100}%`;
+    flake.style.animationDuration = `${11 + Math.random() * 11}s`;
+    flake.style.animationDelay = `${-Math.random() * 22}s`;
+    flake.style.setProperty('--drift', `${Math.random() * 100 - 50}px`);
+    layer.appendChild(flake);
+  }
+  layer.dataset.ready = '1';
+}
+initSnow();
 initSparkles();
 loadTranslations();
 loadLeaderboard();
