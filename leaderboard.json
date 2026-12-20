@@ -2,7 +2,7 @@
   "title": "HYDRA LADDER LEADERBOARD",
   "dailyUpdate": "08:00 AM",
   "resetInfo": "Rankings reset every Friday at 16:00H.",
-  "lastUpdated": "2026-12-20 14:05",
+  "lastUpdated": "2026-12-20 16:29",
   "rows": [
     {
       "rank": 1,
@@ -16,21 +16,21 @@
     },
     {
       "rank": 2,
-      "membership": "250008",
-      "points": 2203,
+      "membership": "250005",
+      "points": 2905,
       "tier": "Bronze IV",
       "tierImage": "images/tiers/bronze4.webp",
-      "progress": 14,
+      "progress": 60,
       "status": "Top 8",
       "statusImage": "images/status/top8.webp"
     },
     {
       "rank": 3,
-      "membership": "250005",
-      "points": 1511,
-      "tier": "Bronze III",
-      "tierImage": "images/tiers/bronze3.webp",
-      "progress": 51,
+      "membership": "250008",
+      "points": 2203,
+      "tier": "Bronze IV",
+      "tierImage": "images/tiers/bronze4.webp",
+      "progress": 14,
       "status": "Top 8",
       "statusImage": "images/status/top8.webp"
     },
@@ -46,6 +46,36 @@
     },
     {
       "rank": 5,
+      "membership": "250319",
+      "points": 795,
+      "tier": "Bronze II",
+      "tierImage": "images/tiers/bronze2.webp",
+      "progress": 59,
+      "status": "Top 8",
+      "statusImage": "images/status/top8.webp"
+    },
+    {
+      "rank": 6,
+      "membership": "250072",
+      "points": 581,
+      "tier": "Bronze II",
+      "tierImage": "images/tiers/bronze2.webp",
+      "progress": 16,
+      "status": "Top 8",
+      "statusImage": "images/status/top8.webp"
+    },
+    {
+      "rank": 7,
+      "membership": "250195",
+      "points": 498,
+      "tier": "Bronze I",
+      "tierImage": "images/tiers/bronze1.webp",
+      "progress": 100,
+      "status": "Top 8",
+      "statusImage": "images/status/top8.webp"
+    },
+    {
+      "rank": 8,
       "membership": "250360",
       "points": 387,
       "tier": "Bronze I",
@@ -55,37 +85,37 @@
       "statusImage": "images/status/top8.webp"
     },
     {
-      "rank": 6,
+      "rank": 9,
       "membership": "250373",
       "points": 222,
       "tier": "Bronze I",
       "tierImage": "images/tiers/bronze1.webp",
       "progress": 30,
-      "status": "Top 8",
-      "statusImage": "images/status/top8.webp"
+      "status": "Almost Promoted",
+      "statusImage": "images/status/promoted.webp"
     },
     {
-      "rank": 7,
+      "rank": 10,
       "membership": "250202",
       "points": 169,
       "tier": "Bronze I",
       "tierImage": "images/tiers/bronze1.webp",
       "progress": 17,
-      "status": "Top 8",
-      "statusImage": "images/status/top8.webp"
+      "status": "Almost Promoted",
+      "statusImage": "images/status/promoted.webp"
     },
     {
-      "rank": 8,
+      "rank": 11,
       "membership": "250138",
       "points": 45,
       "tier": "Unranked",
       "tierImage": "",
       "progress": 0,
-      "status": "Top 8",
-      "statusImage": "images/status/top8.webp"
+      "status": "Almost Promoted",
+      "statusImage": "images/status/promoted.webp"
     },
     {
-      "rank": 9,
+      "rank": 12,
       "membership": "250267",
       "points": 37,
       "tier": "Unranked",
@@ -95,7 +125,7 @@
       "statusImage": "images/status/promoted.webp"
     },
     {
-      "rank": 10,
+      "rank": 13,
       "membership": "250269",
       "points": 31,
       "tier": "Unranked",
@@ -103,36 +133,6 @@
       "progress": 0,
       "status": "Almost Promoted",
       "statusImage": "images/status/promoted.webp"
-    },
-    {
-      "rank": 11,
-      "membership": "250072",
-      "points": 6,
-      "tier": "Unranked",
-      "tierImage": "",
-      "progress": 0,
-      "status": "Almost Promoted",
-      "statusImage": "images/status/promoted.webp"
-    },
-    {
-      "rank": 12,
-      "membership": "",
-      "points": 0,
-      "tier": "Unranked",
-      "tierImage": "",
-      "progress": 0,
-      "status": "Unranked",
-      "statusImage": ""
-    },
-    {
-      "rank": 13,
-      "membership": "",
-      "points": 0,
-      "tier": "Unranked",
-      "tierImage": "",
-      "progress": 0,
-      "status": "Unranked",
-      "statusImage": ""
     },
     {
       "rank": 14,
