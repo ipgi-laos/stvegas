@@ -2,7 +2,7 @@
   "title": "HYDRA LADDER LEADERBOARD",
   "dailyUpdate": "08:00 AM",
   "resetInfo": "Rankings reset every Friday at 16:00H.",
-  "lastUpdated": "2026-12-21 06:08",
+  "lastUpdated": "2026-12-22 06:13",
   "rows": [
     {
       "rank": 1,
@@ -47,10 +47,10 @@
     {
       "rank": 5,
       "membership": "250360",
-      "points": 1790,
+      "points": 1856,
       "tier": "Bronze III",
       "tierImage": "images/tiers/bronze3.webp",
-      "progress": 79,
+      "progress": 86,
       "status": "Top 8",
       "statusImage": "images/status/top8.webp"
     },
@@ -76,16 +76,26 @@
     },
     {
       "rank": 8,
-      "membership": "250195",
-      "points": 498,
-      "tier": "Bronze I",
-      "tierImage": "images/tiers/bronze1.webp",
-      "progress": 100,
+      "membership": "250202",
+      "points": 545,
+      "tier": "Bronze II",
+      "tierImage": "images/tiers/bronze2.webp",
+      "progress": 9,
       "status": "Top 8",
       "statusImage": "images/status/top8.webp"
     },
     {
       "rank": 9,
+      "membership": "250195",
+      "points": 498,
+      "tier": "Bronze I",
+      "tierImage": "images/tiers/bronze1.webp",
+      "progress": 100,
+      "status": "Almost Promoted",
+      "statusImage": "images/status/promoted.webp"
+    },
+    {
+      "rank": 10,
       "membership": "250251",
       "points": 495,
       "tier": "Bronze I",
@@ -95,7 +105,17 @@
       "statusImage": "images/status/promoted.webp"
     },
     {
-      "rank": 10,
+      "rank": 11,
+      "membership": "250143",
+      "points": 476,
+      "tier": "Bronze I",
+      "tierImage": "images/tiers/bronze1.webp",
+      "progress": 94,
+      "status": "Almost Promoted",
+      "statusImage": "images/status/promoted.webp"
+    },
+    {
+      "rank": 12,
       "membership": "250138",
       "points": 434,
       "tier": "Bronze I",
@@ -105,7 +125,7 @@
       "statusImage": "images/status/promoted.webp"
     },
     {
-      "rank": 11,
+      "rank": 13,
       "membership": "250373",
       "points": 222,
       "tier": "Bronze I",
@@ -115,39 +135,19 @@
       "statusImage": "images/status/promoted.webp"
     },
     {
-      "rank": 12,
-      "membership": "250202",
-      "points": 169,
+      "rank": 14,
+      "membership": "250267",
+      "points": 129,
       "tier": "Bronze I",
       "tierImage": "images/tiers/bronze1.webp",
-      "progress": 17,
-      "status": "Almost Promoted",
-      "statusImage": "images/status/promoted.webp"
-    },
-    {
-      "rank": 13,
-      "membership": "250267",
-      "points": 37,
-      "tier": "Unranked",
-      "tierImage": "",
-      "progress": 0,
-      "status": "Almost Promoted",
-      "statusImage": "images/status/promoted.webp"
-    },
-    {
-      "rank": 14,
-      "membership": "250269",
-      "points": 31,
-      "tier": "Unranked",
-      "tierImage": "",
-      "progress": 0,
+      "progress": 7,
       "status": "Almost Promoted",
       "statusImage": "images/status/promoted.webp"
     },
     {
       "rank": 15,
-      "membership": "250064",
-      "points": 6,
+      "membership": "250269",
+      "points": 31,
       "tier": "Unranked",
       "tierImage": "",
       "progress": 0,
