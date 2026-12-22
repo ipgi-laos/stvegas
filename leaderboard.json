@@ -2,7 +2,7 @@
   "title": "HYDRA LADDER LEADERBOARD",
   "dailyUpdate": "08:00 AM",
   "resetInfo": "Rankings reset every Friday at 16:00H.",
-  "lastUpdated": "2026-12-23 06:20",
+  "lastUpdated": "2026-12-23 06:23",
   "rows": [
     {
       "rank": 1,
@@ -86,6 +86,16 @@
     },
     {
       "rank": 9,
+      "membership": "250038",
+      "points": 800,
+      "tier": "Bronze II",
+      "tierImage": "images/tiers/bronze2.webp",
+      "progress": 60,
+      "status": "Almost Promoted",
+      "statusImage": "images/status/promoted.webp"
+    },
+    {
+      "rank": 10,
       "membership": "250251",
       "points": 667,
       "tier": "Bronze II",
@@ -95,7 +105,17 @@
       "statusImage": "images/status/promoted.webp"
     },
     {
-      "rank": 10,
+      "rank": 11,
+      "membership": "250252",
+      "points": 558,
+      "tier": "Bronze II",
+      "tierImage": "images/tiers/bronze2.webp",
+      "progress": 12,
+      "status": "Almost Promoted",
+      "statusImage": "images/status/promoted.webp"
+    },
+    {
+      "rank": 12,
       "membership": "250195",
       "points": 498,
       "tier": "Bronze I",
@@ -105,7 +125,7 @@
       "statusImage": "images/status/promoted.webp"
     },
     {
-      "rank": 11,
+      "rank": 13,
       "membership": "250143",
       "points": 483,
       "tier": "Bronze I",
@@ -115,7 +135,7 @@
       "statusImage": "images/status/promoted.webp"
     },
     {
-      "rank": 12,
+      "rank": 14,
       "membership": "250269",
       "points": 441,
       "tier": "Bronze I",
@@ -125,32 +145,12 @@
       "statusImage": "images/status/promoted.webp"
     },
     {
-      "rank": 13,
-      "membership": "250138",
-      "points": 434,
-      "tier": "Bronze I",
-      "tierImage": "images/tiers/bronze1.webp",
-      "progress": 84,
-      "status": "Almost Promoted",
-      "statusImage": "images/status/promoted.webp"
-    },
-    {
-      "rank": 14,
-      "membership": "250373",
-      "points": 222,
-      "tier": "Bronze I",
-      "tierImage": "images/tiers/bronze1.webp",
-      "progress": 30,
-      "status": "Almost Promoted",
-      "statusImage": "images/status/promoted.webp"
-    },
-    {
       "rank": 15,
-      "membership": "250267",
-      "points": 136,
+      "membership": "250273",
+      "points": 430,
       "tier": "Bronze I",
       "tierImage": "images/tiers/bronze1.webp",
-      "progress": 9,
+      "progress": 82,
       "status": "Almost Promoted",
       "statusImage": "images/status/promoted.webp"
     }
